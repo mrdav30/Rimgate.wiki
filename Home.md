@@ -1,12 +1,12 @@
 # Rimgate Wiki
 
-Rimgate: The Dwarfgate Initiative is a Stargate-inspired expansion mod for RimWorld focused on ancient gate travel, faction conflict, alien biotech, and high-tier technology progression.
+Rimgate is a Stargate-inspired expansion mod for RimWorld focused on ancient gate travel, faction conflict, alien biotech, and high-tier technology progression.
 
 This wiki is the central reference for players and contributors. It will expand as the mod approaches and passes Steam release.
 
 ## Current Snapshot
 
-- Mod name: `Rimgate: The Dwarfgate Initiative`
+- Mod name: `Rimgate: Ancient Legacy`
 - Supported RimWorld version: `1.6`
 - Source repository: <https://github.com/mrdav30/Rimgate>
 - Community Discord: <https://discord.gg/mhwK2QFNBA>
