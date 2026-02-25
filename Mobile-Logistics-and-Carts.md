@@ -11,6 +11,7 @@ For overall unlock sequencing, see [Research and Progression](Research-and-Progr
 - Every cart uses the same load radius (`10` tiles from the cart).
 - Loading uses `Hauling` work; designated pushing uses `Basic` work.
 - `push to...` keeps cargo loaded; `push and dump...` unloads at destination.
+- Enabled carts can be used as mobile stockpiles for construction materials and food.
 - Refrigerated carts preserve perishables only while fueled.
 - You can push a loaded cart through an active gate for map-to-map transfer.
 
@@ -57,7 +58,28 @@ Important behavior:
 - If no pawn can continue loading for about `10` seconds, the manifest auto-finalizes and remaining shortfall is reported.
 - You can cancel loading at any time with `Cancel load`.
 - `Unload` drops all contents near the cart.
+- `Allow use cart contents` toggles whether colonists can pull items directly from the cart without unloading.
 - Carts cannot be pushed while a load manifest is active.
+
+## Using Cart Contents Without Dumping
+
+### `Allow use cart contents` toggle
+
+- Each cart has a per-cart allow/forbid toggle for direct access.
+- `Allow` means colonists can treat the cart as a valid source for supported jobs.
+- `Forbid` means the cart behaves like sealed transit storage until manually unloaded.
+- The setting persists when the cart is pushed and restored after transit.
+
+### Construction materials
+
+- If a cart is set to `Allow`, builders can pull required resources directly from it.
+- Blueprint placement/readouts and right-click construct checks treat enabled cart contents as available resources.
+- This removes the need to pre-dump cargo before construction work begins.
+
+### Food access
+
+- If a cart is set to `Allow`, hungry colonists can take ingestible food directly from the cart.
+- This supports practical field use (for example, survival meals left in a working cart).
 
 ## Pushing Modes
 
@@ -96,6 +118,7 @@ Important behavior:
 - Expecting `Basic`-disabled pawns to execute push designations.
 - Starting long pushes with low fuel and stalling mid-route.
 - Using `push and dump...` when you meant to preserve cargo for gate transfer.
+- Forgetting a cart is set to `Forbid` and expecting builders/eaters to pull from it.
 - Treating carts as caravan cargo animals (they are explicitly non-caravan).
 
 ## Strategy Checklist
@@ -106,3 +129,4 @@ Important behavior:
 - Keep a fuel stockpile near high-traffic cart corridors.
 - Pair one cart lane with each high-volume cluster (freezer, fabrication, hospital, gate room).
 - For gate logistics, pre-stage loaded carts near the DHD/gate to reduce transfer delays.
+- Keep high-throughput carts on `Allow` when you want them to function as mobile stockpiles.
