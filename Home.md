@@ -52,7 +52,7 @@ Rimgate includes conditional patch support for multiple external mods in `Mod/1.
 
 These are patch-based integrations and are only applied when the target mod is present.
 
-## Wiki Navigation (Planned)
+## Wiki Navigation
 
 - [Gate Network Guide](Gate-Network-Guide)
 - [Factions and Pawn Types](Factions-and-Pawn-Types)
