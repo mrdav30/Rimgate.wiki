@@ -27,20 +27,21 @@ For overall unlock sequencing, see [Research and Progression](Research-and-Progr
 | Cart | Capacity | Push Speed Penalty | Fuel Model | Notes |
 | --- | --- | --- | --- | --- |
 | `wheelbarrow` | `136 kg` | Heavy (`Rimgate_PushingCart` severity `0.85`) | None | Cheapest early option; no breakdown/fuel complexity. |
-| `tracked cart` | `320 kg` | Medium (`0.55`) | `chemfuel`, used while pushing | Strong midgame hauler. |
-| `refrigerated tracked cart` | `300 kg` | Medium (`0.55`) | `chemfuel`, continuous drain | Preserves perishables while fueled. |
-| `hover skid` | `520 kg` | Light (`0.15`) | `naquadah`, used while pushing | Highest raw capacity; explosive on kill. |
-| `refrigerated hover skid` | `500 kg` | Light (`0.15`) | `naquadah`, continuous drain | Best cold-chain hauler; explosive on kill. |
+| `tracked cart` | `320 kg` | Medium (`0.55`) | `chemfuel`, push drain scales with load | Strong midgame hauler. |
+| `refrigerated tracked cart` | `300 kg` | Medium (`0.55`) | `chemfuel`, continuous refrigeration drain + load-scaled push drain | Preserves perishables while fueled. |
+| `hover skid` | `520 kg` | Light (`0.15`) | `naquadah`, push drain scales with load | Highest raw capacity; explosive on kill. |
+| `refrigerated hover skid` | `500 kg` | Light (`0.15`) | `naquadah`, continuous refrigeration drain + load-scaled push drain | Best cold-chain hauler; explosive on kill. |
 
 ## Fuel and Runtime Notes
 
-- Non-refrigerated carts (`tracked cart`, `hover skid`) consume fuel while being pushed.
-- Refrigerated carts consume fuel continuously, including when parked.
+- Push fuel use is load-scaled: lightly loaded carts consume less per movement tick; full-capacity loads consume the listed full push rate.
+- Non-refrigerated carts (`tracked cart`, `hover skid`) consume fuel only while being pushed.
+- Refrigerated carts consume fuel continuously when parked to maintain preservation, and also use load-scaled push fuel while moving.
 - If a refrigerated cart runs out of fuel, sealed preservation drops and normal spoilage ticking resumes.
 - If fuel runs out mid-push, the push job fails and the cart is restored nearby.
 - Full-tank baseline endurance:
-  - `tracked cart`: `15` fuel at `135/day` (`~2.7` in-game hours of active pushing)
-  - `hover skid`: `10` fuel at `115/day` (`~2.1` in-game hours of active pushing)
+  - `tracked cart`: `15` fuel at `135/day` (`~2.7` in-game hours of active pushing at full load; longer when lightly loaded)
+  - `hover skid`: `10` fuel at `115/day` (`~2.1` in-game hours of active pushing at full load; longer when lightly loaded)
   - `refrigerated tracked cart`: `25` at `5/day` (`~5` in-game days)
   - `refrigerated hover skid`: `25` at `4/day` (`~6.25` in-game days)
 
