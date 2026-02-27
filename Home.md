@@ -28,6 +28,7 @@ From `Mod/About/About.xml`, the current dependency set is:
 - Dwarfgate network and dialing/travel systems
 - Gate exploration sites and quest chains (planet and orbit variants)
 - Faction packs (Tau'ri, Goa'uld, Wraith, Replicators, plus player-aligned variants)
+- Custom xenotypes and gene-driven faction identities (Jaffa, Kull, Wraith)
 - Symbiote lifecycle systems (hosts, queens, prim'ta progression)
 - Cloning pod workflows (multiple clone types, incidents, tuning via mod settings)
 - Sarcophagus treatment systems (diagnosis, regeneration, restrictions, assignable access)
@@ -56,6 +57,7 @@ These are patch-based integrations and are only applied when the target mod is p
 
 - [Gate Network Guide](Gate-Network-Guide)
 - [Factions and Pawn Types](Factions-and-Pawn-Types)
+- [Xenotypes and Genes](Xenotypes-and-Genes)
 - [Incidents, Quests, and Sites](Incidents-Quests-and-Sites)
 - [Research and Progression](Research-and-Progression)
 - [Items and Resources](Items-and-Resources)
