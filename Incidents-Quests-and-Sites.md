@@ -8,6 +8,7 @@ This guide explains the major event pressure in Rimgate: random incidents, gate-
 - Planet and orbit gate quests are time-limited and can expire if ignored.
 - Many gate-site quests spawn recurring raids after the site map is generated.
 - ZPM usage can start a dedicated defense quest with repeat attacks until the signal stops.
+- Some hostile raids can arrive through your gate and temporarily lock it in incoming mode until the raid ends.
 
 ## Incident Groups
 
@@ -19,6 +20,14 @@ This guide explains the major event pressure in Rimgate: random incidents, gate-
 | Marauders | Large hostile raid event | Uses maraud behavior with roughly double normal raid points. |
 | Mass clone failure | Instantly kills all clone pawns | Controlled by mod setting `Enable clone incidents`. |
 | Symbiote-targeted pathogen | Infects symbiote hosts with plague | Can hit eligible hosts on maps and caravans; immunity can block infection on some pawns. |
+
+### Gate-arrival raids
+
+Some hostile raids can use your local `Dwarfgate` as their entry point instead of edge-walking.
+
+- Treat these as internal breach events, not perimeter-only pressure.
+- If this happens, the gate can be locked in incoming state until the raid is over.
+- Keep your gate room defensible even if your outer walls are strong.
 
 ### Gate-borne incidents
 
@@ -112,5 +121,5 @@ This quest loop is tied to your colony's broadcasting ZPM state.
 
 - Treat every fresh gate site as time-sensitive: plan transport, medicine, and extraction before stepping through.
 - For long site operations, expect periodic reinforcement raids rather than a single-clear map.
-- Keep your home gate defenses ready; some quest-driven raids can use gate arrival if conditions allow.
+- Keep your home gate defenses ready; some quest-driven raids can use gate arrival and temporarily lock your gate while the raid is active.
 - If a site is no longer worth the risk, abandon it early rather than losing a team to stacked raid waves.

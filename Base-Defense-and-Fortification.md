@@ -14,6 +14,7 @@ For raid pressure and hostile site flow, see [Incidents, Quests, and Sites](Inci
   - `Goa'uld`: heavy plasma emplacements, then autonomous turret lines.
 - `durable wall` and `durable door` variants are true fortress tools, but they are intentionally hard to undo.
 - Endgame defense is best run as a package: hard shell + turret overlap + shield infrastructure.
+- Enemy raids can sometimes enter through your `Dwarfgate` and temporarily lock it in incoming mode, so your gate room must be a combat-ready zone.
 
 ## Unlock Path (Recommended)
 
@@ -79,6 +80,14 @@ Operational notes:
   - gate room control zones
   - high-value stockpile vaults
 
+## Gate Room Hardening
+
+- Plan for gate-borne raids as an interior breach vector, not just map-edge pressure.
+- Build hard cover and overlapping arcs that face the gate mouth directly.
+- Keep a fallback line behind the gate room so colonists can reset without losing the whole base core.
+- Avoid storing your most fragile infrastructure directly in the gate room.
+- Assume the gate can stay locked in incoming mode for the duration of the raid.
+
 ## Encounter Security Features (Not Normal Base Builds)
 
 - `proximity alarm`, `force field`, `jammed blast door`, `secret door`, and `aegis door` variants are mainly encounter/quest security content.
@@ -110,6 +119,7 @@ Operational notes:
 - Relying on autonomous turrets without preparing power plus fuel logistics.
 - Clustering explosive-end turrets too tightly and causing chain losses.
 - Committing to durable wall geometry before base logistics are stable.
+- Treating the gate room as logistics-only space instead of a likely combat entry point.
 
 ## Strategy Checklist
 
@@ -118,3 +128,4 @@ Operational notes:
 - Pair autonomous defenses with dedicated power and `naquadah` staging.
 - Reserve durable walls/doors for your true inner ring, not every exterior segment.
 - Integrate shield infrastructure only after the fortification shell is already reliable.
+- Keep a rapid response group near the gate room for gate-entry raids.

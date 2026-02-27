@@ -8,6 +8,7 @@ This guide explains how to run a Dwarfgate network in normal play: finding desti
 - You discover new destinations by decoding `glyph parchment`.
 - Planet destinations are available earlier; orbit destinations require deeper research.
 - Gate travel is extremely dangerous at activation if pawns stand in front of the gate.
+- Hostile raids can sometimes enter through your gate and temporarily lock it in incoming mode until the raid is over.
 
 ## Core Gate Components
 
@@ -102,6 +103,7 @@ Critical safety notes:
   - `Restricted connections`
 
 Note: incoming wormholes cannot be forcibly disengaged from the DHD.
+This also applies to raid-driven incoming gate assaults: if enemies are arriving through the gate, expect temporary lockout until the raid resolves.
 
 ## Transit Sites (Caravan Network Expansion)
 
@@ -131,5 +133,7 @@ Note: incoming wormholes cannot be forcibly disengaged from the DHD.
   - Dial first or wait for lock.
 - `Cannot enter portal: iris closed`:
   - Open iris (and ensure power is available if needed).
+- `Gate seems locked during a raid`:
+  - Some enemy raids can force incoming gate state and prevent manual closure until the raid is over.
 - `Cannot place gate`:
   - One-per-map rule, pocket-map restriction, or address book cap.
