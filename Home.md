@@ -66,6 +66,7 @@ These are patch-based integrations and are only applied when the target mod is p
 - [Symbiotes and Prim'ta](Symbiotes-and-Primta)
 - [Sarcophagus Guide](Sarcophagus-Guide)
 - [Wraith Biomass and Cocoon Operations](Wraith-Biomass-and-Cocoon-Operations)
+- [Wraith Essence Manangement](Wraith-Essence-Manangement)
 - [Cloning Systems](Cloning-Systems)
 - [Mobile Logistics and Carts](Mobile-Logistics-and-Carts)
 - [Shuttles and Planetary Transport](Shuttles-and-Planetary-Transport)

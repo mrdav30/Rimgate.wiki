@@ -1,9 +1,10 @@
 # Wraith Biomass and Cocoon Operations
 
-This guide covers the Wraith resource loop from a player perspective: growing protein, converting it into `biomass`, powering infrastructure, and using cocoon pods to sustain essence-hungry Wraith pawns.
+This guide focuses on the Wraith `biomass` economy: growing protein, cocoon-processing meat, and converting output into power and downstream systems like cloning.
 
-For broader unlock flow, see [Research and Progression](Research-and-Progression).  
-For grid scaling and endgame power defense, see [Power, Shields, and ZPM Infrastructure](Power-Shields-and-ZPM-Infrastructure).  
+For essence feeding, drain abilities, and prisoner/pod automation, see [Wraith Essence Manangement](Wraith-Essence-Manangement).
+For broader unlock flow, see [Research and Progression](Research-and-Progression).
+For grid scaling and endgame power defense, see [Power, Shields, and ZPM Infrastructure](Power-Shields-and-ZPM-Infrastructure).
 For deep cloning mechanics, see [Cloning Systems](Cloning-Systems).
 
 ## At a Glance
@@ -12,8 +13,7 @@ For deep cloning mechanics, see [Cloning Systems](Cloning-Systems).
 - `cocoon spot` turns raw meat into preserved `cocooned meat`, then into `biomass`.
 - Cocoon bills are Wraith-specialized: only pawns with `webbing protein glands` can run them.
 - `biomass generator` gives strong midgame power (`3000W`) with simple fuel handling.
-- Wraith pawns with `essence metabolism` do not use normal food; they need essence feeding.
-- `cocoon pod` operations let you bank living prey for safe, repeatable essence drain cycles.
+- `biomass` demand spikes hard once you start large-scale cloning cycles.
 
 ## Unlock Path (Recommended)
 
@@ -70,41 +70,6 @@ Practical takeaway:
 
 This makes biomass power very stable if your cocoon/meat throughput is consistent and `naquadah` supply is secure.
 
-## Cocoon Pod Operations (Essence Loop)
-
-### Getting pods
-
-- `cocoon pod` is not buildable from Architect by default.
-- You typically encounter pods in Wraith sites or create them with `cocoon wrap`.
-- `cocoon wrap` only targets living colony prisoners and costs `0.4` essence.
-
-### Using pods safely
-
-- Player-owned pods have an `Eject prey` command.
-- Ejected victims get temporary `cocoon pod sickness` plus a mood penalty memory.
-- Empty pods deteriorate over time, so treat them as temporary tools, not permanent furniture.
-
-### Draining essence from pods
-
-- `drain life` can target filled cocoon pods directly (melee range).
-- `drain life` uses its normal cooldown window (`30000` ticks, about `0.5` day).
-- Each drain applies the same life-drain effects as feeding on a pawn directly.
-- Repeated feeding stacks long-term pressure on victims and can become lethal.
-
-### Essence management and automation
-
-Wraith pawns with `essence metabolism`:
-
-- Disable normal food need.
-- Lose essence over time (`~2%` per day baseline).
-- Gain strong penalties when essence is low (`Essence deficit` hediff stages).
-
-Automation behavior:
-
-- Wraith can auto-seek filled cocoon pods to satisfy essence when below their target.
-- This can be toggled per pawn in the essence gizmo (`auto use pods` checkbox).
-- Current behavior prioritizes filled pods and does not auto-switch to loose prisoners when pods are unavailable.
-
 ## Cloning Tie-In
 
 - Cloning uses the same `biomass` economy, so it competes directly with generators and gear production.
@@ -117,14 +82,12 @@ Detailed pod modes, clone types, and optimization facilities are covered in [Clo
 
 - Assigning only `Cooking` and forgetting cocoon bills run under `Crafting` work type.
 - Expecting non-Wraith colonists to run cocoon bills without the webbing gene.
-- Burning all biomass on gear before power and essence infrastructure is stable.
+- Burning all biomass on gear before power and cloning infrastructure is stable.
 - Ignoring naquadah logistics while scaling biomass conversion.
-- Releasing cocoon victims into high-value rooms and then dealing with sickness fallout there.
 
 ## Strategy Checklist
 
 - Designate at least one dedicated webbing-gene crafter for cocoon station throughput.
 - Keep a preserved `cocooned meat` reserve before major raid windows or power spikes.
-- Pair every essence-dependent Wraith team with nearby filled pod access.
 - Stabilize biomass power first, then scale into cloning draw.
 - Keep naquadah as a protected supply line, not an afterthought input.
