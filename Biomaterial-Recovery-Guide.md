@@ -11,8 +11,8 @@ For item-level references, see [Items and Resources](Items-and-Resources).
 - You need a `biomaterial procurement kit` for every attempt.
 - The kit is consumed on attempt (success or failure).
 - Success chance is `base chance x surgery success stat`.
-- Recovery options are now grouped by the research that unlocks them.
-- Each recovery def can target multiple implants/hediffs; the job uses the first matching one on the corpse.
+- Recovery options are grouped by the research that unlocks them.
+- Each recovery def can target multiple implants; the job uses the first matching one on the corpse.
 
 ## Unlock Path
 
@@ -21,7 +21,7 @@ For item-level references, see [Items and Resources](Items-and-Resources).
 3. Build/use `Drug Lab` or `Fabrication Bench` for kit crafting.
 4. Unlock specific recovery categories via their own research (table below).
 5. For archotech-tier extraction, complete `advanced biomaterial recovery` and its prerequisites.
-6. Acquire a valid corpse that contains at least one targeted hediff for the selected recovery option.
+6. Acquire a valid corpse that contains at least one targeted implant for the selected recovery option.
 
 ## Crafting the Recovery Kit
 
@@ -40,14 +40,14 @@ Both recipes currently require `biomaterial recovery` research and can be crafte
 2. Right-click a corpse.
 3. Choose a recovery option if available (for example `recover cortical stack` or `recover bionic implant`).
 
-The float-menu option appears only when the corpse is valid and has at least one hediff listed in that recovery def.
+The float-menu option appears only when the corpse is valid and has at least one implant listed in that recovery def.
 
 ## Eligibility Rules
 
 A recovery option is enabled only if all checks pass:
 
 - Corpse is valid (not destroyed, not forbidden, has an inner pawn).
-- Corpse has at least one targeted hediff from that recovery def’s `removesHediffs` list.
+- Corpse has at least one targeted implant from that recovery def’s `removesHediffs` list.
 - Required research for that recovery def is complete.
 - The selected pawn meets skill requirements defined on the recovery def.
 - At least one reachable/reservable procurement kit is available.
@@ -60,12 +60,12 @@ A recovery option is enabled only if all checks pass:
 3. Pawn goes to the corpse and performs timed recovery work.
 4. On finish, one kit is consumed and success is rolled.
 5. On success:
-   - The first matching hediff from that def’s list is selected.
-   - Output item for that matched hediff is spawned (or `spawnThingOverride` if configured).
-   - The matched hediff is removed from the corpse’s inner pawn.
+   - The first matching implant from that def’s list is selected.
+   - Output item for that matched implant is spawned (or `spawnThingOverride` if configured).
+   - The matched implant is removed from the corpse’s inner pawn.
 6. On failure:
    - No output item.
-   - Hediffs remain unchanged.
+   - Corpse implants remain unchanged.
    - You still lose the kit.
 
 ## Work Time and Success Chance
@@ -81,9 +81,6 @@ Work duration uses:
 Success roll uses:
 
 - `successChance x actor.GetStatValue(successChanceStat)`
-- Current base defs use:
-  - `successChance = 0.8`
-  - `successChanceStat = MedicalSurgerySuccessChance`
 
 Practical takeaway: higher surgery success improves expected output per kit.
 
@@ -116,7 +113,7 @@ Current definitions are grouped by unlock research:
 - No kit on-map or kit is forbidden/unreachable.
 - Corpse is rotten for defs that disallow rotten recovery.
 - Pawn fails skill checks.
-- Corpse does not contain any targeted hediff for the selected recovery option.
+- Corpse does not contain any targeted implant for the selected recovery option.
 - Research prerequisite is not complete.
 
 ## Strategy Checklist
