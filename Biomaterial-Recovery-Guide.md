@@ -30,7 +30,7 @@ For item-level references, see [Items and Resources](Items-and-Resources).
 | Recipe | Medicine Input | Other Inputs | Skills | Work | Output |
 | --- | --- | --- | --- | --- | --- |
 | `assemble bio-procurement kit (medicine)` | `4` industrial medicine | `5 steel`, `5 cloth`, `5 chemfuel` | `Crafting 5`, `Medicine 6` | `2400` | `1 kit` |
-| `assemble bio-procurement kit (glitter)` | `1` ultratech medicine | `5 steel`, `5 cloth`, `5 chemfuel` | `Crafting 5`, `Medicine 4` | `1800` | `1 kit` |
+| `assemble bio-procurement kit (glitter)` | `1` ultratech medicine | `5 steel`, `5 cloth`, `5 chemfuel` | `Crafting 4`, `Medicine 4` | `1800` | `1 kit` |
 
 Both recipes currently require `biomaterial recovery` research and can be crafted at `Drug Lab` or `Fabrication Bench`.
 
@@ -76,7 +76,7 @@ Work duration uses:
 - Current base defs use:
   - `workAmount = 2000`
   - `workSpeedStat = MedicalOperationSpeed`
-  - baseline skill requirements: `Medicine 6`, `Intellectual 6`
+  - baseline skill requirements: `Medicine 5`, `Intellectual 5`
 
 Success roll uses:
 
