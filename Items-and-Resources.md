@@ -61,7 +61,7 @@ For dialing/exploration item flow, also see [Gate Network Guide](Gate-Network-Gu
 | `primogenitor sphere` | One-time transformation artifact (Jaffa host path) | Usable artifact item | Consumed on use; plan recipient carefully. |
 | `iris installation kit` | Installs iris on a Dwarfgate | `gate iris` research | Single-use strategic defensive upgrade item. |
 | `tunnel crystal` | Instantly clears designated mine tiles in an area | `Tok'ra excavation` research | Single-use, decays over time, only targets mine-designated rock. |
-| `biomaterial procurement kit` | Required consumable kit for corpse biomaterial recovery jobs | Crafted after `Bionics` | Consumed on recovery attempts; success chance scales with medical/surgery stats. |
+| `biomaterial procurement kit` | Required consumable kit for corpse biomaterial recovery jobs | `biomaterial recovery` research | Consumed on recovery attempts; success chance scales with medical/surgery stats. See [Biomaterial Recovery Guide](Biomaterial-Recovery-Guide). |
 | `scribbled note` / `scribbled notice` | Lore and site flavor trail items | Exploration/site content | Usually not economy-critical, but useful context for vault/site narratives. |
 
 ## Practical Strategy Checklist

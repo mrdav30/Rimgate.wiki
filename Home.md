@@ -61,6 +61,7 @@ These are patch-based integrations and are only applied when the target mod is p
 - [Incidents, Quests, and Sites](Incidents-Quests-and-Sites)
 - [Research and Progression](Research-and-Progression)
 - [Items and Resources](Items-and-Resources)
+- [Biomaterial Recovery Guide](Biomaterial-Recovery-Guide)
 - [Apparel and Utilities](Apparel-and-Utilities)
 - [Weapons](Weapons)
 - [Buildings and Structures](Buildings-and-Structures)
