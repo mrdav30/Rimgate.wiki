@@ -34,14 +34,14 @@ For overall unlock sequencing, see [Research and Progression](Research-and-Progr
 
 ## Fuel and Runtime Notes
 
-- Push fuel use is load-scaled: lightly loaded carts consume less per movement tick; full-capacity loads consume the listed full push rate.
+- Push fuel use is load-scaled with a baseline: carts always consume at least the listed base push rate while moving, and at full load consume about double that base rate.
 - Non-refrigerated carts (`tracked cart`, `hover skid`) consume fuel only while being pushed.
 - Refrigerated carts consume fuel continuously when parked to maintain preservation, and also use load-scaled push fuel while moving.
 - If a refrigerated cart runs out of fuel, sealed preservation drops and normal spoilage ticking resumes.
 - If fuel runs out mid-push, the push job fails and the cart is restored nearby.
 - Full-tank baseline endurance:
-  - `tracked cart`: `15` fuel at `135/day` (`~2.7` in-game hours of active pushing at full load; longer when lightly loaded)
-  - `hover skid`: `10` fuel at `115/day` (`~2.1` in-game hours of active pushing at full load; longer when lightly loaded)
+  - `tracked cart`: base `67.5/day` while moving (`15` fuel = `~5.3` in-game hours at empty load), up to `135/day` at full load (`~2.7` in-game hours)
+  - `hover skid`: base `57.5/day` while moving (`10` fuel = `~4.2` in-game hours at empty load), up to `115/day` at full load (`~2.1` in-game hours)
   - `refrigerated tracked cart`: `25` at `5/day` (`~5` in-game days)
   - `refrigerated hover skid`: `25` at `4/day` (`~6.25` in-game days)
 
