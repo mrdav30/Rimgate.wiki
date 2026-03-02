@@ -35,8 +35,7 @@ These patches are conditional and only apply when the matching mod is active.
 | `Dubs Bad Hygiene` (`Lite` / `Thirst` variants) | `Patches_DubsBadHygiene.xml` | Excludes hygiene-related hediff treatment in sarcophagus flows. | `Integrated` |
 | `Dubs Rimatomics` | `Patches_DubsRimatomics.xml` | Allows sarcophagus treatment for `RadiationIncurable`. | `Integrated` |
 | `Expanded Prosthetics and Organ Engineering - Forked` | `Patches_EpoeForked.xml` | Adjusts specific EPOE post-surgery consciousness caps to prevent bad outcomes. | `Integrated` |
-| `Hospitality` | `Patches_Hospitality.xml` | Lets hospitality guests use sarcophagus patient behavior in relax duty flow. | `Integrated` |
-| `Quarry` | `Patches_Quarry.xml` | Enables `MALP` mech quarry mining work type. | `Integrated` |
+| `Quarry` | `Patches_Quarry.xml` | Enables `MALP` mech and `Unas` quarry mining work type. | `Integrated` |
 | `Rimsec Security (Continued)` | `Patches_RimsecSecurity.xml` | Blocks purely mechanical Rimsec units from sarcophagus treatment. | `Integrated` |
 | `Vanilla Factions Expanded - Pirates` | `Patches_VanillaFactionsExpandedPirates.xml` | Applies warcasket/shellcasket-specific sarcophagus trait rules. | `Integrated` |
 | `Vanilla Furniture Expanded - Medical Module` | `Patches_VanillaFurnitureExpandedMedicalModule.xml` | Adds Tau'ri surgery lights as an operating-table linkable facility. | `Integrated` |

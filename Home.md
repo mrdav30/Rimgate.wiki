@@ -41,7 +41,6 @@ Rimgate includes conditional patch support for multiple external mods in `Mod/1.
 
 - Dubs Bad Hygiene
 - Dubs Rimatomics
-- Hospitality
 - Quarry
 - EPOE Forked
 - Vanilla Factions Expanded - Pirates
