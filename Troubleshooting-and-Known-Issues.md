@@ -32,7 +32,7 @@ For sarcophagus and cloning details, see [Sarcophagus Guide](Sarcophagus-Guide) 
 
 | Symptom (What You See) | Likely Cause | What To Do |
 | --- | --- | --- |
-| Rimgate missing from mod list, or immediate startup red errors | Missing dependency or broken manual install layout | Re-enable required dependencies. If manual install, verify the mod folder contains `About`, `Defs`, `Assemblies`, and `AssetBundles`. |
+| Rimgate missing from mod list, or immediate startup red errors | Missing dependency or broken manual install layout | Re-enable required dependencies. If installing locally, use the repository's `Mod` folder: `About` and `LoadFolders.xml` are at its root; `Defs`, `Patches`, `AssetBundles` and `Assemblies/Rimgate.dll` are under `1.6`. |
 | `Cannot place ...` gate errors | One-gate-per-map rule, address book cap, or pocket map placement | Place only one Dwarfgate per map, avoid pocket maps, and free address slots if the address book is full. |
 | `Cannot decode: ...` | `glyph deciphering` not researched, no path, or address book full | Research `glyph deciphering`, make parchment reachable, and clear address space if needed. |
 | `Cannot dial: ...` | Unlinked DHD, no power, gate already active/incoming, no destination, or missing mod equipment | Ensure DHD is linked and powered, gate is idle, destinations exist, and `gate modification equipment` is active for orbit dialing. |

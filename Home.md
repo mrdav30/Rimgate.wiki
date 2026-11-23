@@ -82,9 +82,9 @@ These are patch-based integrations and are only applied when the target mod is p
 - XML definitions: `Mod/1.6/Defs/`
 - Compatibility patches: `Mod/1.6/Patches/`
 - C# source: `Source/Rimgate/`
-- Build script (assembly): `build-assembly.ps1`
-- Build script (assetbundle): `build-assetbundle.ps1`
-- Build script (full release): `build-release.ps1`
+- Build script (assembly): `.assets/scripts/build-assembly.ps1`
+- Build script (assetbundle): `.assets/scripts/build-assetbundle.ps1`
+- Build script (full release): `.assets/scripts/build-release.ps1`
 - Raw art/audio source: `AssetsRaw/` (do not manually place raw assets in `Mod/`)
 
 ## Feedback

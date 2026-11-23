@@ -6,6 +6,10 @@ Source of truth: `Mod/1.6/Patches/` and `Mod/About/About.xml`.
 
 ## At a Glance
 
+- RimWorld `1.6` is the only declared and configured build target. Version
+  selection in the scripts does not establish `1.7` compatibility.
+- `Integrated` below means integration code/patches exist; it does not identify
+  a recently tested game build or dependency combination.
 - Rimgate has required dependencies that must be present for the mod to load.
 - It also ships multiple optional compatibility patches that activate only when the target mod is detected.
 - Most optional integrations are focused on keeping `Goa'uld sarcophagus` behavior sane across other modded health systems.
@@ -24,6 +28,11 @@ These are hard requirements from `About.xml`.
 | `Odyssey` | `Ludeon.RimWorld.Odyssey` | Core content dependency |
 | `Biotech` | `Ludeon.RimWorld.Biotech` | Core content dependency |
 | `Anomaly` | `Ludeon.RimWorld.Anomaly` | Core content dependency |
+
+The C# build also needs Dubs Bad Hygiene reference binaries because the 1.6
+project compiles its optional integration against `BadHygiene.dll`. That is a
+build prerequisite, not an additional required runtime mod in `About.xml`.
+Runtime absence/presence checks remain necessary when changing that integration.
 
 ## Optional Mod Integrations
 
